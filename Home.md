@@ -6,7 +6,7 @@ lisp言語は、2番目に古い高水準プログラミング言語。
 
 高水準プログラミング言語(人間用のプログラミング言語)の中では、言語開発がしやすい言語。
 
-あまり、自分は詳しくないので詳しく知りたい人は[wiki](https://ja.wikipedia.org/wiki/LISP)を参照してください。
+あまり、自分は詳しくないので詳しく知りたい人は[wikipedia](https://ja.wikipedia.org/wiki/LISP)を参照してください。
 ## レシピ
 1. lisp言語に触ってみる
 common lisp言語やscheme言語などを使ってみてlisp言語の雰囲気を感じてください。
